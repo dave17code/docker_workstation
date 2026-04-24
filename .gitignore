@@ -1,0 +1,8 @@
+# Mac OS 기본 숨김 파일
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 에디터 관련 파일 (VSCode 등을 쓸 경우)
+.vscode/
+.idea/
